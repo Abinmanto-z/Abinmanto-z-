@@ -1,0 +1,106 @@
+
+Action: file_editor view /app/frontend/src/index.css
+Observation: /app/frontend/src/index.css:
+48|        /* Vintage Color Palette */
+49|        --vintage-cream: #FBF9F6;
+50|        --vintage-charcoal: #2C2C2C;
+51|        --vintage-brown: #8B5A3C;
+52|        --vintage-gray: #E8E5E0;
+53|    }
+54|  .dark {
+55|        --background: 0 0% 3.9%;
+56|        --foreground: 0 0% 98%;
+57|        --card: 0 0% 3.9%;
+58|        --card-foreground: 0 0% 98%;
+59|        --popover: 0 0% 3.9%;
+60|        --popover-foreground: 0 0% 98%;
+61|        --primary: 0 0% 98%;
+62|        --primary-foreground: 0 0% 9%;
+63|        --secondary: 0 0% 14.9%;
+64|        --secondary-foreground: 0 0% 98%;
+65|        --muted: 0 0% 14.9%;
+66|        --muted-foreground: 0 0% 63.9%;
+67|        --accent: 0 0% 14.9%;
+68|        --accent-foreground: 0 0% 98%;
+69|        --destructive: 0 62.8% 30.6%;
+70|        --destructive-foreground: 0 0% 98%;
+71|        --border: 0 0% 14.9%;
+72|        --input: 0 0% 14.9%;
+73|        --ring: 0 0% 83.1%;
+74|        --chart-1: 220 70% 50%;
+75|        --chart-2: 160 60% 45%;
+76|        --chart-3: 30 80% 55%;
+77|        --chart-4: 280 65% 60%;
+78|        --chart-5: 340 75% 55%;
+79|    }
+80|}
+81|
+82|@layer base {
+83|  * {
+84|    @apply border-border;
+85|    }
+86|  body {
+87|    @apply bg-background text-foreground;
+88|    }
+89|}
+90|
+91|@layer components {
+92|  .font-serif {
+93|    font-family: 'Playfair Display', serif;
+94|  }
+95|  
+96|  .bg-vintage-cream {
+97|    background-color: var(--vintage-cream);
+98|  }
+99|  
+100|  .text-vintage-charcoal {
+101|    color: var(--vintage-charcoal);
+102|  }
+103|  
+104|  .text-vintage-brown {
+105|    color: var(--vintage-brown);
+106|  }
+107|  
+108|  .bg-vintage-brown {
+109|    background-color: var(--vintage-brown);
+110|  }
+111|  
+112|  .border-vintage-brown {
+113|    border-color: var(--vintage-brown);
+114|  }
+115|  
+116|  .text-vintage-cream {
+117|    color: var(--vintage-cream);
+118|  }
+119|  
+120|  .bg-vintage-charcoal {
+121|    background-color: var(--vintage-charcoal);
+122|  }
+123|  
+124|  .bg-vintage-gray {
+125|    background-color: var(--vintage-gray);
+126|  }
+127|}
+128|
+129|/* Smooth scrolling */
+130|html {
+131|  scroll-behavior: smooth;
+132|}
+133|
+134|/* Custom scrollbar */
+135|::-webkit-scrollbar {
+136|  width: 8px;
+137|}
+138|
+139|::-webkit-scrollbar-track {
+140|  background: var(--vintage-cream);
+141|}
+142|
+143|::-webkit-scrollbar-thumb {
+144|  background: var(--vintage-brown);
+145|  border-radius: 4px;
+146|}
+147|
+148|::-webkit-scrollbar-thumb:hover {
+149|  background: #6B4226;
+150|}
